@@ -4,7 +4,7 @@ A version of the port for the first Xbox (2001), separate from the
 [PC version](../../README.md): its own program, graphics, sound and converted game files, and its own
 limitations and bugs. **Experimental:** it has been played on one console.
 
-Uses AI assistance (Claude Code).
+Very early WIP, first release [here](https://github.com/Spooky098529/ITC-Recomp/releases/tag/xbox-poc)
 
 ## What you need
 
@@ -22,9 +22,6 @@ Uses AI assistance (Claude Code).
 3. The result is in the folder `xboxresult`: `itc.iso`, a disc image. For the files themselves, to copy to
    the Xbox's hard disk, run it with `--loose` and copy `xboxresult/loose`.
 
-The first time it runs, the game copies files to the Xbox's hard disk. Let it finish: if it's
-interrupted, it starts over.
-
 `build_itc_xbox --help` lists every option. The most useful ones:
 
 | Option | What |
@@ -34,34 +31,10 @@ interrupted, it starts over.
 | `--screen-16` | A 16-bit screen, which takes less memory |
 | `--720p` | 1280x720, for consoles with more memory and development kits. Slower, and not tried on a console |
 
-## Multiplayer
-
-Online battles, against other Xboxes and the [PC version](../multiplayer.md) on the same server. **Played in
-xemu only so far, not on a console.** The Xbox needs a network cable, and the network set up in its dashboard.
-
-The builder puts the settings in the game. Without them, the menu's Multiplayer item is grayed out:
-
-```
-build_itc_xbox --server example.com --player-name YourName --player-flag US
-```
-
-On Windows, type it in a command prompt opened in the builder's folder: a double click can't give it options.
-
-| Option | What |
-|---|---|
-| `--server` | The server's address, with its port if that isn't 21006: `example.com:21007` |
-| `--player-name` | What other players see: 1 to 15 plain letters, digits and signs |
-| `--player-flag` | The flag beside the name, which can be left out: `AU`, `AT`, `BE`, `CA`, `CN`, `DK`, `FI`, `FR`, `DE`, `HK`, `IE`, `IT`, `JP`, `KR`, `MX`, `NL`, `NZ`, `NO`, `SG`, `ES`, `SE`, `CH`, `TW`, `GB`, `US` |
-
-To change them later, run the builder again. With `--loose`, you can edit `xbox/multiplayer.txt` beside
-`default.xbe` instead (`multiplayer_server=`, `player_name=` and `player_flag=`, a line each) and start the
-game again.
-
 ## Picture
 
-- 640x480 at 30 frames a second. It drops, to about 25 at worst in the last drives, when many cars
-  are close.
-- Widescreen or 4:3, as set in the Xbox's dashboard. In widescreen the TV has to stretch the picture.
+- 640x480 at 30 frames a second. It drops, to about 25 in some places 
+- Widescreen or 4:3, widescreen is recommended 
 
 ## Saves
 
@@ -72,17 +45,14 @@ Saves from the Xbox 360 or the PC version haven't been tried.
 
 **Missing effects:**
 
-- Skid marks, sparks and tire smoke. The tires' physics are the same.
+- Skid marks, sparks and tire smoke. 
 - The rear-view mirror.
-- The color filter and the glow over the picture.
+- Color filters and light bloom.
 - Street lamps' light on the road and walls: they light only the cars.
-- The movies, and the roadworks (cones and barriers).
 
 **Simpler than the original's:** the red trails and the exhaust's smoke (neither in split screen), the
 motion blur, the cars' shadows and reflections (traffic has no reflections), most textures, and all cars
 but the one you race in. Less of the course is loaded at once, so buildings can appear in the distance.
-
-There are no mods, and none of the PC version's settings but multiplayer's three.
 
 ## Known bugs
 
@@ -93,9 +63,7 @@ There are no mods, and none of the PC version's settings but multiplayer's three
 
 If the game stops, holding both triggers, Back and Start for half a second usually restarts the Xbox.
 
-**Not in this version:** split screen.
-
-**Little or not tested on a console:** more than one controller, loading a saved replay,
+**Little or not tested on a console:** split screen, more than one controller, loading a saved replay,
 720p and PAL consoles.
 
 A release writes no log. To report a bug, say what you were doing, which car and course, and what
