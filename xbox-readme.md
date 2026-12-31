@@ -5,8 +5,7 @@
 ## Install
 
 1. Extract everything in the release's zip, `itc-xbox-<version>.zip`, beside the game's `DATA` folder.
-2. Run `build_itc_xbox.exe` on Windows, or `./build_itc_xbox` in a terminal on Linux. It takes a few
-   minutes at most on a recent PC.
+2. Run `build_itc_xbox.exe` on Windows, or `./build_itc_xbox` in a terminal on Linux
 3. The result is in the folder `xboxresult`: `itc.iso`, a disc image. For the files themselves, to copy to
    the Xbox's hard disk, run it with `--loose` and copy `xboxresult/loose`.
 
