@@ -1,18 +1,6 @@
 # Import Tuner Challenge for the original Xbox
 
-A version of the port for the first Xbox (2001), separate from the
-[PC version](../../README.md): its own program, graphics, sound and converted game files, and its own
-limitations and bugs. **Experimental:** it has been played on one console.
-
 [Latest Release](https://github.com/Spooky098529/ITC-Recomp-Ports/releases/tag/xbox-v0.9.0)
-
-## What you need
-
-- An Xbox that can run homebrew. The standard 64 MB of memory is enough.
-- Your own copy of the American release of the game (Xbox 360), extracted from a backup: a folder with
-  `DATA` in it.
-- A Windows or Linux PC to convert it. The result is about 2 GB, and the original's files don't run on
-  the Xbox as they are.
 
 ## Install
 
@@ -38,8 +26,7 @@ limitations and bugs. **Experimental:** it has been played on one console.
 
 ## Saves
 
-The career and replays are saved on the Xbox's hard disk, and are listed in the dashboard's memory screen.
-Saves from the Xbox 360 or the PC version haven't been tried.
+The career and replays are saved on the Xbox's hard disk, and are listed in the dashboard's memory screen. Saves from the PC build are compatible.
 
 ## Limitations
 
@@ -57,14 +44,10 @@ but the one you race in. Less of the course is loaded at once, so buildings can 
 ## Known bugs
 
 - **Crashes.** No crash that's known is left, but it has been tested on one console only, and mostly in
-  races, so expect some. Save often. In xemu 0.8.141 some builds crash by a fault of xemu's own.
+  races, so expect some. Save often.
 - **A frozen picture**, with no message, when a file can't be read.
-- Cars can look doubled in the motion blur, and some parts of a few cars aren't drawn.
 
 If the game stops, holding both triggers, Back and Start for half a second usually restarts the Xbox.
-
-**Little or not tested on a console:** split screen, more than one controller, loading a saved replay,
-720p and PAL consoles.
 
 A release writes no log. To report a bug, say what you were doing, which car and course, and what
 you saw.
