@@ -19,6 +19,17 @@
 | `--screen-16` | A 16-bit screen, which takes less memory |
 | `--720p` | 1280x720, for consoles with more memory and development kits. Slower, and not tried on a console |
 
+## Multiplayer
+
+Give the builder a server and a name:
+
+```
+build_itc_xbox --server example.com --player-name YourName
+```
+
+Add `--player-flag US` (or another country's code) to show a flag. You can play against the PC version on
+the same server.
+
 ## Picture
 
 - 640x480 at 30 frames a second. It drops, to about 25 in some places 
