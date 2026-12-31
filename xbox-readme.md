@@ -1,5 +1,7 @@
 # Import Tuner Challenge for the original Xbox
 
+<img width="2045" height="1634" alt="Screenshot_20261231_162953" src="https://github.com/user-attachments/assets/8027b9f5-d9ea-421b-81db-682e2cccc29f" />
+
 [Latest Release](https://github.com/Spooky098529/ITC-Recomp-Ports/releases/tag/xbox-v0.9.0)
 
 ## Install
