@@ -48,6 +48,7 @@ The career and replays are saved on the Xbox's hard disk, and are listed in the 
 - The rear-view mirror.
 - Color filters and light bloom.
 - Street lamps' light on the road and walls: they light only the cars.
+- Glass shaders are broken
 
 **Simpler than the original's:** the red trails and the exhaust's smoke (neither in split screen), the
 motion blur, the cars' shadows and reflections (traffic has no reflections), most textures, and all cars
