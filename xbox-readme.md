@@ -4,7 +4,7 @@ A version of the port for the first Xbox (2001), separate from the
 [PC version](../../README.md): its own program, graphics, sound and converted game files, and its own
 limitations and bugs. **Experimental:** it has been played on one console.
 
-Very early WIP, first release [here](https://github.com/Spooky098529/ITC-Recomp/releases/tag/xbox-poc)
+[Latest Release](https://github.com/Spooky098529/ITC-Recomp-Ports/releases/tag/xbox-v0.9.0)
 
 ## What you need
 
